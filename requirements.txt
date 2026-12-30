@@ -1,0 +1,8 @@
+PySide6>=6.7
+psutil>=5.9
+zstandard>=0.22
+py7zr>=0.21
+Pillow>=10.3
+pikepdf>=8.15
+filetype>=1.2
+pytest>=8.0
